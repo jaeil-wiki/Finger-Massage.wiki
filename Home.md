@@ -1,3 +1,3 @@
-[Welcome to the Finger-Massage wiki!
+Apple HapticFeedbackManager
 
-](https://developer.apple.com/documentation/appkit/nshapticfeedbackperformer)
+https://developer.apple.com/documentation/appkit/nshapticfeedbackmanager
